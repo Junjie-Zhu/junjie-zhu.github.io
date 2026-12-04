@@ -21,10 +21,14 @@
 </head>
 <body id="top" data-page="projects">
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="bg-grid" aria-hidden="true"></div><div class="bg-glow" aria-hidden="true"></div>
   <header class="nav" id="nav">
-    <a class="nav-logo" href="index.html" aria-label="Junjie Zhu, home">junjie<span class="logo-dot">.</span>zhu</a>
-    <nav class="nav-links" id="navigation" aria-label="Main navigation"><a href="index.html">About</a><a href="experience.html">Experience</a><a href="research.html">Research</a><a href="project.html" class="active" aria-current="page">Projects</a></nav>
+    <a class="nav-logo" href="index.html" aria-label="Junjie Zhu, home"><img src="assets/favicon.svg" width="35" height="35" alt="">Junjie Zhu</a>
+    <nav class="nav-links" id="navigation" aria-label="Main navigation">
+      <a href="index.html">About</a>
+      <a href="experience.html">Experience</a>
+      <a href="research.html">Research</a>
+      <a href="project.html" class="active" aria-current="page">Projects</a>
+    </nav>
     <div class="nav-actions">
       <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme" hidden>
         <svg class="icon-sun" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
@@ -33,11 +37,46 @@
       <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-controls="navigation" aria-expanded="false" hidden><span></span><span></span><span></span></button>
     </div>
   </header>
-  <main id="main" tabindex="-1"><section class="page-hero"><p class="page-kicker">ENSEMBLES ACROSS PROTEIN SYSTEMS</p><h1 class="page-title">IDPFold2</h1><p class="page-desc">Extending conformational ensemble prediction to multidomain proteins and protein complexes.</p><p class="breadcrumb"><a href="project.html">Projects</a><span aria-hidden="true"> / </span><span>IDPFold2</span></p></section><div class="project-detail"><div class="project-actions"><a class="download-link" href="https://doi.org/10.64898/2026.01.14.699584">Read the preprint</a><a class="download-link" href="https://github.com/Junjie-Zhu/IDPFold2">Source code</a><a class="download-link" href="https://doi.org/10.5281/zenodo.18239595">Models &amp; data</a></div><article class="content-block"><span class="tag">Preprint · 2026</span><h2>Beyond individual disordered chains</h2><p>IDPFold2 combines flow matching with a mixture-of-experts (MoE) architecture to model heterogeneous protein conformational ensembles. It extends ensemble generation to multidomain proteins and protein assemblies.</p><p>The framework learns from a hybrid dataset combining PDB structures with mdCATH, IDRome-o, and AF-CALVADOS simulations. Generated ensembles are evaluated using BioEmu-Benchmarks and PeptoneBench.</p></article>
-<section class="method-flow" aria-label="IDPFold2 method overview"><div><span>INPUT</span><h3>Protein sequences</h3><p>Monomer or multimer</p></div><div><span>MODEL</span><h3>Flow matching + MoE</h3><p>Sequence-conditioned generation</p></div><div><span>OUTPUT</span><h3>Structural ensembles</h3><p>Multiple conformations</p></div></section>
-<article class="content-block"><h2>Using IDPFold2</h2><p>Provide a CSV file containing system names and sequences. Monomer and multimer inference are configured separately; multimer inputs use colon-separated chain sequences.</p><p>The repository provides inference and training workflows, a Colab monomer preview, and scripts for comparing generated ensembles with simulation and experimental references.</p><div class="resource-links"><a class="text-link" href="https://github.com/Junjie-Zhu/IDPFold2#inference">Inference documentation</a><a class="text-link" href="https://colab.research.google.com/github/Junjie-Zhu/IDPFold2/blob/main/notebooks/IDPFold2_colab_monomer_preview.ipynb">Colab notebook</a></div></article>
-<article class="content-block"><h2>Research resources</h2><div class="resource-links"><a class="text-link" href="https://doi.org/10.5281/zenodo.18239595">Checkpoints and datasets</a><a class="text-link" href="https://github.com/Junjie-Zhu/IDPFold2/tree/main/benchmarks">Benchmark workflows</a><a class="text-link" href="https://github.com/Junjie-Zhu/IDPFold2/issues">Questions and issues</a></div><p class="project-note">For current installation instructions, model files, and reproducibility details, consult the repository and its linked data deposit.</p></article>
-<article class="citation-block"><h2>Preprint</h2><p><strong>Junjie Zhu</strong> et al. Extending Conformational Ensemble Prediction to Multidomain Proteins and Protein Complex. <em>bioRxiv</em> (2026).</p><a class="text-link" href="https://doi.org/10.64898/2026.01.14.699584">DOI: 10.64898/2026.01.14.699584</a></article></div></main>
-  <footer class="footer"><div class="footer-inner"><span>© <span id="year">2026</span> Junjie Zhu</span><span class="footer-credit">Adapted from <a class="" href="https://github.com/decodermu/decodermu.github.io">Junxi Mu’s website</a></span><a class="back-top" href="#top">Back to top</a></div></footer>
+  <main id="main" tabindex="-1">
+    <header class="page-head">
+      <p class="breadcrumb"><a href="project.html">Projects</a> <span>/</span> IDPFold2</p>
+      <h1>IDPFold2</h1>
+      <p class="lead">IDPFold2 predicts ensembles for multidomain proteins and protein complexes. It uses flow matching with a mixture of experts to model both folded domains and flexible regions.</p>
+      <div class="resources"><a href="https://doi.org/10.64898/2026.01.14.699584">Preprint</a>
+            <a href="https://github.com/Junjie-Zhu/IDPFold2">GitHub</a>
+            <a href="https://doi.org/10.5281/zenodo.18239595">Models and data</a>
+            <a href="https://colab.research.google.com/github/Junjie-Zhu/IDPFold2/blob/main/notebooks/IDPFold2_colab_monomer_preview.ipynb">Colab notebook</a>
+            <a href="https://github.com/Junjie-Zhu/IDPFold2/tree/main/benchmarks">Benchmarks</a></div>
+    </header>
+    <figure class="comparison">
+      <div>
+        <img src="assets/chains.svg" width="200" height="120" alt="Two sequences, one teal and one blue.">
+        <p>Two protein chains</p>
+      </div>
+      <div>
+        <img src="assets/complex.svg" width="200" height="120" alt="Teal and blue traces show alternative arrangements of the two chains.">
+        <p>Alternative arrangements of the complex</p>
+      </div>
+      <figcaption>Schematic of a two-chain complex. Each color represents one chain.</figcaption>
+    </figure>
+    <section class="note">
+      <h2>Evaluation</h2>
+      <p>We used BioEmu benchmarks to assess how well the model captures changes in protein structure. We compared the resulting ensembles with experimental measurements using PeptoneBench.</p>
+    </section>
+    <section class="note">
+      <h2>Preprint</h2>
+      <div>
+        <h3><a href="https://doi.org/10.64898/2026.01.14.699584">Extending Conformational Ensemble Prediction to Multidomain Proteins and Protein Complex</a></h3>
+        <p>Junjie Zhu et al. · bioRxiv, 2026</p>
+        <a href="https://doi.org/10.64898/2026.01.14.699584">doi.org/10.64898/2026.01.14.699584</a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© <span id="year">2026</span> Junjie Zhu</span>
+      <span>Design adapted from <a href="https://github.com/decodermu/decodermu.github.io">Junxi Mu</a></span>
+    </div>
+  </footer>
 </body>
 </html>

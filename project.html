@@ -21,10 +21,14 @@
 </head>
 <body id="top" data-page="projects">
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="bg-grid" aria-hidden="true"></div><div class="bg-glow" aria-hidden="true"></div>
   <header class="nav" id="nav">
-    <a class="nav-logo" href="index.html" aria-label="Junjie Zhu, home">junjie<span class="logo-dot">.</span>zhu</a>
-    <nav class="nav-links" id="navigation" aria-label="Main navigation"><a href="index.html">About</a><a href="experience.html">Experience</a><a href="research.html">Research</a><a href="project.html" class="active" aria-current="page">Projects</a></nav>
+    <a class="nav-logo" href="index.html" aria-label="Junjie Zhu, home"><img src="assets/favicon.svg" width="35" height="35" alt="">Junjie Zhu</a>
+    <nav class="nav-links" id="navigation" aria-label="Main navigation">
+      <a href="index.html">About</a>
+      <a href="experience.html">Experience</a>
+      <a href="research.html">Research</a>
+      <a href="project.html" class="active" aria-current="page">Projects</a>
+    </nav>
     <div class="nav-actions">
       <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme" hidden>
         <svg class="icon-sun" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
@@ -33,8 +37,44 @@
       <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-controls="navigation" aria-expanded="false" hidden><span></span><span></span><span></span></button>
     </div>
   </header>
-  <main id="main" tabindex="-1"><section class="page-hero"><p class="page-kicker">METHODS &amp; SOFTWARE</p><h1 class="page-title">Projects</h1><p class="page-desc">Open research tools for generating biomolecular ensembles and recovering atomic detail.</p></section><section class="section featured-projects" aria-label="Featured projects"><article class="featured-project"><div><p class="card-eyebrow">FLOW MATCHING · MIXTURE OF EXPERTS</p><h2><a href="project-idpfold2.html">IDPFold2</a></h2><p>Conformational ensemble prediction for multidomain proteins and protein complexes, combining flow matching with a mixture-of-experts architecture.</p><div class="project-meta"><span class="tag">Preprint · 2026</span><span>Monomers &amp; multimers</span></div><div class="resource-links"><a class="text-link" href="project-idpfold2.html">Explore IDPFold2</a><a class="text-link" href="https://github.com/Junjie-Zhu/IDPFold2">Source code</a></div></div><div class="project-concept"><span>SEQUENCE</span><b>Flow matching + MoE</b><span>CONFORMATIONAL ENSEMBLES</span></div></article>
-<article class="featured-project"><div><p class="card-eyebrow">DIFFUSION · INTRINSIC DISORDER</p><h2><a href="project-idpfold.html">IDPFold</a></h2><p>Sequence-conditioned diffusion for generating conformational ensembles of intrinsically disordered proteins, without multiple sequence alignments or experimental inputs at inference.</p><div class="project-meta"><span class="tag">Advanced Science · 2025</span></div><div class="resource-links"><a class="text-link" href="project-idpfold.html">Explore IDPFold</a><a class="text-link" href="https://github.com/Junjie-Zhu/IDPFold">Source code</a></div></div><div class="project-concept"><span>SEQUENCE</span><b>Fine-tuned diffusion</b><span>DISORDERED PROTEIN ENSEMBLES</span></div></article></section><section class="section"><div class="section-head"><h2>Related projects</h2></div><div class="research-grid"><article class="project-card"><p class="card-eyebrow">JCTC · 2026</p><h3>StruCloze</h3><p>A unified framework for reconstructing all-atom biomolecular structures from coarse-grained representations and inpainting missing regions.</p><a class="card-link" href="https://github.com/Junjie-Zhu/StruCloze">Repository</a></article><article class="project-card"><p class="card-eyebrow">Briefings in Bioinformatics · 2024</p><h3>Phanto-IDP</h3><p>A compact generative model for intrinsically disordered protein backbones and enhanced conformational sampling.</p><a class="card-link" href="https://github.com/Junjie-Zhu/Phanto-IDP">Repository</a></article><article class="project-card"><p class="card-eyebrow">IJMS · 2023</p><h3>VAE conformational sampling</h3><p>Variational autoencoders for exploring the conformational space of ordered and disordered proteins.</p><a class="card-link" href="https://github.com/Junjie-Zhu/VAE">Repository</a></article></div></section></main>
-  <footer class="footer"><div class="footer-inner"><span>© <span id="year">2026</span> Junjie Zhu</span><span class="footer-credit">Adapted from <a class="" href="https://github.com/decodermu/decodermu.github.io">Junxi Mu’s website</a></span><a class="back-top" href="#top">Back to top</a></div></footer>
+  <main id="main" tabindex="-1">
+    <header class="page-head">
+      <h1>Projects</h1>
+    </header>
+    <section class="projects" aria-label="Featured projects">
+      <article>
+        <div><img src="assets/domains.svg" width="200" height="120" alt=""></div>
+        <div>
+          <p class="date">bioRxiv preprint · 2026</p>
+          <h2><a href="project-idpfold2.html">IDPFold2</a></h2>
+          <p>IDPFold2 uses flow matching to predict how protein domains and chains can arrange themselves in a complex.</p>
+          <div class="resources"><a href="project-idpfold2.html">Project details</a>
+            <a href="https://github.com/Junjie-Zhu/IDPFold2">GitHub</a></div>
+        </div>
+      </article>
+      <article>
+        <div><img src="assets/disorder.svg" width="200" height="120" alt=""></div>
+        <div>
+          <p class="date">Advanced Science · 2025</p>
+          <h2><a href="project-idpfold.html">IDPFold</a></h2>
+          <p>IDPFold uses diffusion to predict an ensemble of structures from the sequence of an intrinsically disordered protein.</p>
+          <div class="resources"><a href="project-idpfold.html">Project details</a>
+            <a href="https://github.com/Junjie-Zhu/IDPFold">GitHub</a></div>
+        </div>
+      </article>
+    </section>
+    <section>
+      <h2>Related software</h2>
+      <div class="software"><h3><a href="https://github.com/Junjie-Zhu/StruCloze">StruCloze</a></h3><p>Restores atomic detail in proteins and nucleic acids.</p></div>
+      <div class="software"><h3><a href="https://github.com/Junjie-Zhu/Phanto-IDP">Phanto-IDP</a></h3><p>Generates backbone structures for disordered proteins.</p></div>
+      <div class="software"><h3><a href="https://github.com/Junjie-Zhu/VAE">VAE</a></h3><p>Explores protein conformations with a variational autoencoder.</p></div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© <span id="year">2026</span> Junjie Zhu</span>
+      <span>Design adapted from <a href="https://github.com/decodermu/decodermu.github.io">Junxi Mu</a></span>
+    </div>
+  </footer>
 </body>
 </html>

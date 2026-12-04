@@ -30,7 +30,14 @@
   root.classList.add('nav-ready');
   menuToggle.hidden = false;
   setMenu(false);
-  menuToggle.addEventListener('click', () => setMenu(menuToggle.getAttribute('aria-expanded') !== 'true'));
+  menuToggle.addEventListener('click', () => {
+    const opening = menuToggle.getAttribute('aria-expanded') !== 'true';
+    setMenu(opening);
+    if (opening) navigation.querySelector('a').focus();
+  });
+  header.addEventListener('focusout', event => {
+    if (event.relatedTarget && !header.contains(event.relatedTarget)) setMenu(false);
+  });
   navigation.addEventListener('click', event => { if (event.target.closest('a')) setMenu(false); });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && menuToggle.getAttribute('aria-expanded') === 'true') {

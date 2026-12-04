@@ -5,7 +5,7 @@ A static English academic website for [Junjie Zhu](https://junjie-zhu.github.io/
 ## Pages
 
 - `index.html`: introduction, research focus, selected work, and contact links.
-- `experience.html`: education, research experience, industry experience, and skills.
+- `experience.html`: education, research, and internships.
 - `research.html`: research interests, the IDPFold2 preprint, and selected publications.
 - `project.html`: featured and related research software.
 - `project-idpfold.html`: IDPFold overview, architecture, paper, and documentation.
@@ -25,11 +25,11 @@ Open http://127.0.0.1:8000. No package installation or build step is required.
 
 Edit the HTML files directly. Each page contains its own complete content and navigation, so the site remains readable without JavaScript. Keep shared headers and footers consistent when editing.
 
-- `style.css` retains the upstream template styles.
+- `style.css` defines the shared navigation, light and dark palettes, and footer.
 - `academic.css` provides the academic layout, typography, and responsive adaptations.
 - `theme.js` applies a saved light/dark preference before paint, falling back to the operating system preference.
 - `main.js` handles the accessible mobile menu, theme button, and footer year. Browser storage is optional.
-- `assets/` contains the favicon and the IDPFold architecture image.
+- `assets/` contains the favicon, original SVG schematics, and the full IDPFold architecture image.
 - `sitemap.xml` and `robots.txt` describe the six public pages. Update them if pages are added or renamed.
 
 The original CV is source material and is not included in the public website. Publication counts and citation metrics are intentionally not maintained here.
