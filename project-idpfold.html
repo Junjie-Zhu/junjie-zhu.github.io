@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IDPFold | Junjie Zhu</title>
+  <meta name="description" content="IDPFold: sequence-conditioned diffusion for conformational ensemble generation of intrinsically disordered proteins. Paper, source code, and method overview.">
+  <meta name="author" content="Junjie Zhu">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="IDPFold | Junjie Zhu">
+  <meta property="og:description" content="IDPFold: sequence-conditioned diffusion for conformational ensemble generation of intrinsically disordered proteins. Paper, source code, and method overview.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://junjie-zhu.github.io/project-idpfold.html">
+  <link rel="canonical" href="https://junjie-zhu.github.io/project-idpfold.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="academic.css">
+  <script src="theme.js"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "IDPFold | Junjie Zhu", "url": "https://junjie-zhu.github.io/project-idpfold.html", "description": "IDPFold: sequence-conditioned diffusion for conformational ensemble generation of intrinsically disordered proteins. Paper, source code, and method overview."}</script>
+  <script src="main.js" defer></script>
+</head>
+<body id="top" data-page="projects">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="bg-grid" aria-hidden="true"></div><div class="bg-glow" aria-hidden="true"></div>
+  <header class="nav" id="nav">
+    <a class="nav-logo" href="index.html" aria-label="Junjie Zhu, home">junjie<span class="logo-dot">.</span>zhu</a>
+    <nav class="nav-links" id="navigation" aria-label="Main navigation"><a href="index.html">About</a><a href="experience.html">Experience</a><a href="research.html">Research</a><a href="project.html" class="active" aria-current="page">Projects</a></nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme" hidden>
+        <svg class="icon-sun" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        <svg class="icon-moon" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 13a9 9 0 1 1-10-10 7 7 0 0 0 10 10Z"/></svg>
+      </button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-controls="navigation" aria-expanded="false" hidden><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"><section class="page-hero"><p class="page-kicker">SEQUENCE TO DISORDERED ENSEMBLES</p><h1 class="page-title">IDPFold</h1><p class="page-desc">Accurate generation of conformational ensembles for intrinsically disordered proteins.</p><p class="breadcrumb"><a href="project.html">Projects</a><span aria-hidden="true"> / </span><span>IDPFold</span></p></section><div class="project-detail"><div class="project-actions"><a class="download-link" href="https://doi.org/10.1002/advs.202511636">Read the paper</a><a class="download-link" href="https://github.com/Junjie-Zhu/IDPFold">Source code</a></div><article class="content-block"><span class="tag">Advanced Science · 2025</span><h2>Modeling proteins as ensembles</h2><p>IDPFold is a sequence-conditioned generative model for intrinsically disordered proteins. It combines protein language model features with a fine-tuned diffusion model to sample multiple conformations from an amino-acid sequence.</p><p>The model is pretrained on experimental protein structures and fine-tuned on simulated IDP ensembles from IDRome. At inference, it requires neither a multiple sequence alignment nor experimental restraints.</p></article>
+<figure class="science-figure"><img src="assets/idpfold-overview.png" width="2250" height="2195" alt="IDPFold architecture: sequence embeddings condition a diffusion process that iteratively denoises protein structures to generate an ensemble." loading="lazy"><figcaption>Overview of the IDPFold diffusion framework. Source: <a href="https://github.com/Junjie-Zhu/IDPFold">IDPFold repository</a>.</figcaption></figure>
+<article class="content-block"><h2>What the method does</h2><ul class="body-list"><li>Generates multiple protein conformations directly from sequence.</li><li>Uses ESM-2 sequence features to condition structure generation.</li><li>Evaluates ensemble properties against experimental SAXS and NMR measurements.</li></ul></article>
+<article class="content-block"><h2>Getting started</h2><p>The repository includes installation instructions, example FASTA inputs, checkpoint links, and inference commands. Follow its README for the current environment and model setup.</p><div class="resource-links"><a class="text-link" href="https://github.com/Junjie-Zhu/IDPFold#installation">Installation guide</a><a class="text-link" href="https://github.com/Junjie-Zhu/IDPFold#inference">Inference guide</a></div></article>
+<article class="citation-block"><h2>Publication</h2><p><strong>Junjie Zhu</strong>, Zhengxin Li, Zhuoqi Zheng, et al. Accurate Generation of Conformational Ensembles for Intrinsically Disordered Proteins with IDPFold. <em>Advanced Science</em> 12(48), e11636 (2025).</p><a class="text-link" href="https://doi.org/10.1002/advs.202511636">DOI: 10.1002/advs.202511636</a></article><p class="section-end"><a class="text-link" href="project-idpfold2.html">Explore the next generation: IDPFold2</a></p></div></main>
+  <footer class="footer"><div class="footer-inner"><span>© <span id="year">2026</span> Junjie Zhu</span><span class="footer-credit">Adapted from <a class="" href="https://github.com/decodermu/decodermu.github.io">Junxi Mu’s website</a></span><a class="back-top" href="#top">Back to top</a></div></footer>
+</body>
+</html>
